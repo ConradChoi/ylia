@@ -51,6 +51,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-5GZFXLXB');`,
           }}
         />
+        <Script
+          id="umami"
+          src="https://stats.ylia.io/yl.js"
+          data-website-id="577cff96-a3a1-48c7-941c-03703336cf4a"
+          strategy="afterInteractive"
+        />
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-5GZFXLXB"
