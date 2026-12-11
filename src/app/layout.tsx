@@ -34,7 +34,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
       </head>
-      <body>
+      <body className="min-h-dvh flex flex-col">
         <Script
           id="gtm"
           strategy="afterInteractive"
@@ -62,7 +62,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
         <LanguageProvider>
           <Header />
-          <main id="main">{children}</main>
+          <main id="main" className="flex-1">{children}</main>
           <Footer />
         </LanguageProvider>
       </body>
