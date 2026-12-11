@@ -64,6 +64,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const { title, description, ogLocale } = translations[lang].meta;
     document.documentElement.lang = lang;
+    /* 페이지마다 제목이 따로 있으므로, 언어별 제목·설명은 홈에서만 바꾼다 */
+    if (window.location.pathname !== "/") return;
     document.title = title;
 
     const setMeta = (selector: string, content: string) => {

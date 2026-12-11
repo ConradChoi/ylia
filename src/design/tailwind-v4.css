@@ -1,0 +1,98 @@
+/* =========================================================================
+   Tailwind CSS v4 연결 파일
+   프로젝트의 메인 CSS(예: src/app.css)에서 이 순서로 불러온다:
+     @import "tailwindcss";
+     @import "./design/tokens.css";
+     @import "./design/theme.css";
+     @import "./design/tailwind-v4.css";
+   이후 클래스 예: bg-primary text-on-primary rounded-control shadow-card
+                  text-h2 font-display text-fg-muted border-line max-w-content
+   ========================================================================= */
+
+@theme inline {
+  /* 색: 의미 이름 */
+  --color-bg: var(--ds-bg);
+  --color-bg-subtle: var(--ds-bg-subtle);
+  --color-surface: var(--ds-surface);
+  --color-surface-sunken: var(--ds-surface-sunken);
+  --color-surface-inverse: var(--ds-surface-inverse);
+  --color-fg: var(--ds-text);
+  --color-fg-secondary: var(--ds-text-secondary);
+  --color-fg-muted: var(--ds-text-muted);
+  --color-fg-disabled: var(--ds-text-disabled);
+  --color-fg-inverse: var(--ds-text-inverse);
+  --color-link: var(--ds-text-link);
+  --color-line: var(--ds-border);
+  --color-line-strong: var(--ds-border-strong);
+  --color-divider: var(--ds-divider);
+  --color-primary: var(--ds-primary);
+  --color-primary-hover: var(--ds-primary-hover);
+  --color-primary-active: var(--ds-primary-active);
+  --color-on-primary: var(--ds-on-primary);
+  --color-primary-soft: var(--ds-primary-soft);
+  --color-primary-soft-fg: var(--ds-primary-soft-text);
+  --color-accent: var(--ds-accent);
+  --color-on-accent: var(--ds-on-accent);
+  --color-accent-soft: var(--ds-accent-50);
+  --color-success: var(--ds-success);  --color-success-soft: var(--ds-success-soft);
+  --color-warning: var(--ds-warning);  --color-warning-soft: var(--ds-warning-soft);
+  --color-danger: var(--ds-danger);    --color-danger-soft: var(--ds-danger-soft);
+  --color-info: var(--ds-info);        --color-info-soft: var(--ds-info-soft);
+
+  /* 색: 단계 (일러스트, 배경 띠 등 의미 토큰으로 안 되는 곳만) */
+  --color-brand-50: var(--ds-brand-50);   --color-brand-100: var(--ds-brand-100);
+  --color-brand-200: var(--ds-brand-200); --color-brand-300: var(--ds-brand-300);
+  --color-brand-400: var(--ds-brand-400); --color-brand-500: var(--ds-brand-500);
+  --color-brand-600: var(--ds-brand-600); --color-brand-700: var(--ds-brand-700);
+  --color-brand-800: var(--ds-brand-800); --color-brand-900: var(--ds-brand-900);
+  --color-gray-50: var(--ds-gray-50);   --color-gray-100: var(--ds-gray-100);
+  --color-gray-200: var(--ds-gray-200); --color-gray-300: var(--ds-gray-300);
+  --color-gray-400: var(--ds-gray-400); --color-gray-500: var(--ds-gray-500);
+  --color-gray-600: var(--ds-gray-600); --color-gray-700: var(--ds-gray-700);
+  --color-gray-800: var(--ds-gray-800); --color-gray-900: var(--ds-gray-900);
+
+  /* 폰트 */
+  --font-display: var(--ds-font-display);
+  --font-sans: var(--ds-font-body);
+  --font-mono: var(--ds-font-mono);
+
+  /* 글자 크기 */
+  --text-display: var(--ds-text-display); --text-display--line-height: var(--ds-lh-display);
+  --text-h1: var(--ds-text-h1); --text-h1--line-height: var(--ds-lh-h1);
+  --text-h2: var(--ds-text-h2); --text-h2--line-height: var(--ds-lh-h2);
+  --text-h3: var(--ds-text-h3); --text-h3--line-height: var(--ds-lh-h3);
+  --text-h4: var(--ds-text-h4); --text-h4--line-height: var(--ds-lh-h4);
+  --text-lg: var(--ds-text-lg); --text-lg--line-height: var(--ds-lh-lg);
+  --text-md: var(--ds-text-md); --text-md--line-height: var(--ds-lh-md);
+  --text-sm: var(--ds-text-sm); --text-sm--line-height: var(--ds-lh-sm);
+  --text-xs: var(--ds-text-xs); --text-xs--line-height: var(--ds-lh-xs);
+
+  /* 모서리 */
+  --radius-control: var(--ds-radius-control);
+  --radius-card: var(--ds-radius-card);
+  --radius-chip: var(--ds-radius-chip);
+  --radius-image: var(--ds-radius-image);
+
+  /* 그림자 */
+  --shadow-sm: var(--ds-shadow-sm);
+  --shadow-md: var(--ds-shadow-md);
+  --shadow-lg: var(--ds-shadow-lg);
+  --shadow-card: var(--ds-card-shadow);
+
+  /* 폭 (max-w-content 등) */
+  --container-content: var(--ds-container);
+  --container-wide: var(--ds-container-wide);
+  --container-narrow: var(--ds-container-narrow);
+
+  /* 움직임 */
+  --ease-ds: var(--ds-ease);
+}
+
+/* 반복해서 쓰는 조합 */
+@utility card { background: var(--ds-card-bg); border: var(--ds-card-border); border-radius: var(--ds-radius-card); box-shadow: var(--ds-card-shadow); }
+@utility section-y { padding-block: var(--ds-section-y); }
+@utility container-ds { width: 100%; max-width: calc(var(--ds-container) + var(--ds-gutter) * 2); margin-inline: auto; padding-inline: var(--ds-gutter); }
+@utility h-control-sm { height: var(--ds-control-sm); }
+@utility h-control-md { height: var(--ds-control-md); }
+@utility h-control-lg { height: var(--ds-control-lg); }
+@utility h-input { height: var(--ds-input-h); }

@@ -13,7 +13,7 @@ export default function PrivacyContent() {
   return (
     <main className="max-w-3xl mx-auto px-6 py-16">
       <div className="flex items-center justify-between mb-10">
-        <Link href="/" className="text-sm text-[var(--color-blue)] hover:underline">
+        <Link href="/" className="text-sm text-link hover:underline">
           ← {p.back}
         </Link>
         <div className="flex gap-2">
@@ -24,8 +24,8 @@ export default function PrivacyContent() {
               className={cn(
                 "px-3 py-1.5 text-xs rounded-md border transition-colors",
                 (lang === "ko" ? "ko" : "en") === l
-                  ? "border-[var(--color-blue)] text-[var(--color-blue)] font-medium"
-                  : "border-[var(--color-border)] text-[var(--color-gray-500)]"
+                  ? "border-primary text-link font-medium"
+                  : "border-line text-fg-muted"
               )}
             >
               {l === "ko" ? "한국어" : "English"}
@@ -34,17 +34,17 @@ export default function PrivacyContent() {
         </div>
       </div>
 
-      <h1 className="text-3xl font-bold text-[var(--color-text)] mb-4">{p.title}</h1>
-      <p className="text-sm text-[var(--color-gray-500)] leading-relaxed mb-2">{p.intro}</p>
-      <p className="text-xs text-[var(--color-gray-400)] mb-10">{p.effective}</p>
+      <h1 className="text-3xl font-bold text-fg mb-4">{p.title}</h1>
+      <p className="text-sm text-fg-muted leading-relaxed mb-2">{p.intro}</p>
+      <p className="text-xs text-fg-muted mb-10">{p.effective}</p>
 
       <div className="space-y-8">
         {p.sections.map((section) => (
           <section key={section.title}>
-            <h2 className="text-base font-semibold text-[var(--color-text)] mb-2">{section.title}</h2>
+            <h2 className="text-base font-semibold text-fg mb-2">{section.title}</h2>
             <ul className="space-y-1.5">
               {section.body.map((line) => (
-                <li key={line} className="text-sm text-[var(--color-gray-500)] leading-relaxed">
+                <li key={line} className="text-sm text-fg-muted leading-relaxed">
                   {line}
                 </li>
               ))}

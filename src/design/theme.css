@@ -1,0 +1,35 @@
+/* =========================================================================
+   theme.css · ylia.io 테마 1안 「작업대」   정한 날: 2026. 12. 11.
+   tokens.css 바로 다음에 불러온다.  <html data-shape="crisp" data-elevation="line">
+   ========================================================================= */
+
+:root {
+  /* 1) 주색: 작업대의 짙은 초록 (흰 글자 대비 7.6:1) */
+  --ds-brand: #1F5D4C;
+  --ds-on-brand: #ffffff;
+
+  /* 2) 강조색: 상태 배지·작은 표시에만 */
+  --ds-accent: #F2C94C;
+  --ds-on-accent: #1A1F1C;
+
+  /* 3) 회색 온도: 주색과 같게 */
+  --ds-neutral-tint: #1F5D4C;
+
+  /* 4) 폰트 */
+  --ds-font-display: "Wanted Sans Variable", "Wanted Sans", "Pretendard Variable", Pretendard, -apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", sans-serif;
+  --ds-font-body: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans KR", sans-serif;
+
+  /* 6) 이 서비스만의 값 */
+  --ds-bg: #F6F8F6;
+  --ds-bg-subtle: #E7EFEA;
+  --ds-surface: #ffffff;
+  --ds-surface-inverse: #16201C;
+  --ds-text: #1A1F1C;
+  --ds-text-secondary: #333B37;
+  --ds-text-muted: #4F5B56;
+  --ds-text-inverse: #C9D3CE;
+  --ds-border: #D5DDD8;
+  --ds-container: 1200px;
+  --ds-section-y: 88px;
+  --ds-header-h: 68px;
+}

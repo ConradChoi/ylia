@@ -11,3 +11,5 @@ Figma: https://www.figma.com/design/sSiZRsO2M7gg9WttRoGYVj (일리아 팀 · Dra
 | 5 디자인 컨셉·시안 | 05-design-concept.md | 03 디자인 컨셉 3안 · 04 시안 홈 3안 비교 · 05 시안 1안 전체 페이지 | 1안 작업대 확정, 전체 7개 화면 시안 완료 (대표님 확인 대기) |
 
 범위: 문서와 Figma만. 코드·배포·DNS는 바꾸지 않음.
+
+| 6 개발 | 06-build.md | — | 시안대로 개발, 오픈 승인 대기 |

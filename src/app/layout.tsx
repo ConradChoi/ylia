@@ -1,26 +1,19 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
+import { LanguageProvider } from "@/contexts/LanguageContext";
+import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "YLIA Co., Ltd. — Your Life Is Alive",
+  metadataBase: new URL("https://ylia.io"),
+  title: { default: "YLIA Co., Ltd. — We build and run our own products", template: "%s | YLIA Co., Ltd." },
   description:
-    "A company creating connections through technology, education, media, and publishing so small businesses, individuals, and enterprises can live better.",
-  keywords: ["일리아", "YLIA", "SEEPN", "FKP", "Find Korean Partners", "ShapeTest", "바라미디어", "트루스앤미"],
+    "YLIA builds and runs small products that help people live better. We can build yours the same way.",
+  keywords: ["일리아", "YLIA", "ShapeTest", "SEEPN", "Find Korean Partners", "교회 찾기", "MindSnap", "Bookmaker", "외주 개발", "AI 도입"],
   openGraph: {
     title: "YLIA Co., Ltd.",
-    description: "Your Life Is Alive",
+    description: "We build and run small products that help people live better.",
     url: "https://ylia.io",
     siteName: "YLIA",
     locale: "en_US",
@@ -35,11 +28,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} scroll-smooth antialiased`}
-    >
-      <body className="bg-white text-[var(--color-text)]">
+    <html lang="en" data-shape="crisp" data-elevation="line">
+      <head>
+        <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="anonymous" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css" />
+      </head>
+      <body>
         <Script
           id="gtm"
           strategy="afterInteractive"
@@ -65,7 +60,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
-        {children}
+        <LanguageProvider>
+          <Header />
+          <main id="main">{children}</main>
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );
