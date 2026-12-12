@@ -54,12 +54,40 @@ export const PRODUCTS: Product[] = [
     url: "https://mindsnap.ylia.io", image: "/products/mindsnap.jpg",
     one: { ko: "감정·사진·목소리로 남기는 하루 기록", en: "A daily journal of feelings, photos and voice", ja: "気持ち・写真・声で残す一日の記録", zh: "用心情、照片和声音记录每一天" },
     who: { ko: "나를 돌보고 싶은 누구나", en: "Anyone who wants to look after themselves", ja: "自分をいたわりたいすべての方", zh: "想照顾好自己的每个人" },
+    detail: {
+      problem: {
+        ko: "바쁜 하루에는 나를 돌아볼 틈이 없습니다. MindSnap은 사진 한 장, 음성 한 마디, 오늘의 기분만으로 하루를 남기게 하고, 하루 끝에는 여섯 가지 질문으로 오늘을 차분히 정리하게 돕습니다.",
+        en: "On busy days there is no time to look back. MindSnap lets you keep the day with a photo, a voice note and today's mood, and at the end of the day six short questions help you sort it out calmly.",
+        ja: "忙しい一日には、自分を振り返る余裕がありません。MindSnap は写真1枚、ひとことの声、今日の気分だけで一日を残し、一日の終わりには6つの質問で今日を静かに整理できるようにします。",
+        zh: "忙碌的日子里，很难有时间回顾自己。MindSnap 只需一张照片、一句语音和今天的心情就能记下这一天，并在一天结束时用六个问题帮你平静地整理今天。",
+      },
+      features: {
+        ko: ["사진·음성으로 빠르게 기록, 음성은 글로 옮겨 줌", "기분 5단계 기록과 '오늘을 기억할래' 6단계 돌아보기", "도형심리·에니어그램 등 나를 알아가는 검사와 저널 모아 보기"],
+        en: ["Quick notes by photo or voice; voice is turned into text", "Five-level mood log and a six-step daily review", "Self-discovery tests such as shape psychology and Enneagram, all gathered in your journal"],
+        ja: ["写真・声ですばやく記録、声は文字に変換", "気分の5段階記録と6ステップの一日の振り返り", "図形心理・エニアグラムなど自分を知るテストと、ジャーナルでまとめて見返す"],
+        zh: ["用照片和语音快速记录，语音自动转为文字", "五级心情记录与六步每日回顾", "图形心理、九型人格等认识自己的测试，并在日记中集中查看"],
+      },
+    },
   },
   {
     slug: "bible", name: { ko: "성경 길잡이", en: "Bible Guide", ja: "聖書ガイド", zh: "圣经向导" }, group: "mind", status: "beta",
     url: "https://bible.ylia.io", image: "/products/bible.jpg",
     one: { ko: "성경 66권을 처음 읽는 분 곁에 두는 길잡이", en: "A companion for first-time readers of the 66 books of the Bible", ja: "聖書66巻を初めて読む方のそばに置くガイド", zh: "陪伴初读圣经 66 卷的人的向导" },
     who: { ko: "성경을 처음 읽는 분", en: "First-time Bible readers", ja: "聖書を初めて読む方", zh: "初次阅读圣经的人" },
+    detail: {
+      problem: {
+        ko: "성경을 처음 펴면 66권이 어떻게 이어지는지, 낯선 지명과 풍습이 무엇인지 알기 어렵습니다. 성경 길잡이는 권마다 이름의 뜻과 구조, 장별 줄거리, 지명과 그 시대의 문화를 함께 보여 줍니다.",
+        en: "When you first open the Bible, it is hard to see how the 66 books connect or what unfamiliar places and customs mean. Bible Guide shows, for each book, the meaning of its name, its structure, chapter-by-chapter summaries, places and the culture of the time.",
+        ja: "初めて聖書を開くと、66巻がどうつながるのか、見慣れない地名や風習が何なのか分かりにくいものです。聖書ガイドは巻ごとに名前の意味と構成、章ごとのあらすじ、地名とその時代の文化をあわせて紹介します。",
+        zh: "初次翻开圣经，很难看出 66 卷书如何衔接，也不明白陌生的地名和风俗。圣经向导为每一卷书介绍书名含义与结构、各章梗概、地名以及当时的文化。",
+      },
+      features: {
+        ko: ["구약 39권 · 신약 27권 한눈에 보기", "권별 구조와 장별 길잡이, 지명과 시대 문화", "8주 입문 '처음 걸음'과 1년 1독 읽기 계획"],
+        en: ["All 39 Old Testament and 27 New Testament books at a glance", "Book structure, chapter guides, places and historical culture", "Reading plans: an 8-week starter path and the whole Bible in a year"],
+        ja: ["旧約39巻・新約27巻をひと目で", "巻ごとの構成と章ごとのガイド、地名と時代の文化", "8週間の入門コースと1年で通読する読書計画"],
+        zh: ["旧约 39 卷、新约 27 卷一目了然", "各卷结构与分章导读，地名与时代文化", "8 周入门路线与一年读完圣经的阅读计划"],
+      },
+    },
   },
   {
     slug: "church", name: { ko: "교회 찾기", en: "Church Finder", ja: "教会さがし", zh: "教会查找" }, group: "mind", status: "live",
@@ -87,6 +115,20 @@ export const PRODUCTS: Product[] = [
     url: "https://www.dache.kr", image: "/products/dache.jpg",
     one: { ko: "가치관으로 만나는 프라이빗 결혼 매칭", en: "Private marriage matching based on shared values", ja: "価値観で出会うプライベート結婚マッチング", zh: "以价值观为基础的私密婚恋匹配" },
     who: { ko: "결혼을 준비하는 분", en: "People preparing for marriage", ja: "結婚を考えている方", zh: "正在准备结婚的人" },
+    detail: {
+      problem: {
+        ko: "조건만 맞춰 주는 만남은 그다음을 알려 주지 않습니다. 다채는 재직·소득 같은 조건은 서류로 확인하고, 그 너머의 가치관과 삶의 결로 사람을 잇습니다. 가입비 대신 성혼사례비로 운영해 회원과 같은 목표를 봅니다.",
+        en: "Matching on conditions alone says little about what comes next. Dache checks conditions such as job and income with documents, then connects people by values and way of life. It charges a success fee instead of a sign-up fee, so it shares the same goal as its members.",
+        ja: "条件だけを合わせる出会いは、その先を教えてくれません。Dache は職業・収入などの条件を書類で確認し、その先の価値観と生き方で人をつなぎます。入会金ではなく成婚料で運営し、会員と同じ目標を目指します。",
+        zh: "只看条件的相亲，无法告诉你之后会怎样。Dache 用证明文件核实工作、收入等条件，再以价值观和生活方式连接彼此。不收入会费，而是收取成婚酬谢金，与会员目标一致。",
+      },
+      features: {
+        ko: ["매치메이커의 깊이 있는 첫 상담", "스펙을 뺀 25가지 질문 '채움지'로 서로를 먼저 이해", "재직·소득·가족관계 서류 확인, 가입비 없이 성혼사례비"],
+        en: ["An in-depth first consultation with a matchmaker", "A 25-question profile without specs, so you understand each other first", "Job, income and family documents checked; no sign-up fee, success fee only"],
+        ja: ["マッチメーカーによる丁寧な初回相談", "スペックを除いた25の質問で、まずお互いを理解", "職業・収入・家族関係の書類を確認、入会金なしの成婚料制"],
+        zh: ["由红娘进行深入的首次咨询", "去掉条件的 25 个问题档案，先了解彼此", "核实工作、收入与家庭关系证明，无入会费，仅收成婚酬谢金"],
+      },
+    },
   },
   {
     slug: "seepn", name: same("SEEPN"), group: "biz", status: "live",
@@ -133,6 +175,20 @@ export const PRODUCTS: Product[] = [
     url: "https://book.ylia.io", image: "/products/bookmaker.jpg",
     one: { ko: "원고 하나로 인쇄 PDF·표지·전자책까지", en: "One manuscript to print PDF, cover and e-book", ja: "原稿ひとつで印刷用PDF・表紙・電子書籍まで", zh: "一份书稿生成印刷 PDF、封面和电子书" },
     who: { ko: "책을 직접 내는 저자", en: "Authors who publish on their own", ja: "自分で本を出す著者", zh: "自行出版的作者" },
+    detail: {
+      problem: {
+        ko: "책을 직접 내려면 인쇄소에 넘길 파일, 표지, 전자책을 따로 만들어야 합니다. Bookmaker는 Word·한글·PDF·EPUB 원고 하나로 인쇄용 본문 PDF와 표지 PDF, EPUB 전자책을 한 번에 만듭니다.",
+        en: "Publishing a book yourself means preparing the print file, the cover and the e-book separately. Bookmaker turns one manuscript in Word, Hangul, PDF or EPUB into a print-ready interior PDF, a cover PDF and an EPUB e-book in one go.",
+        ja: "自分で本を出すには、印刷所に渡すファイル、表紙、電子書籍を別々に作る必要があります。Bookmaker は Word・ハングル・PDF・EPUB の原稿ひとつから、印刷用の本文PDF、表紙PDF、EPUB電子書籍を一度に作ります。",
+        zh: "自行出书，需要分别准备印刷文件、封面和电子书。Bookmaker 用一份 Word、韩文（Hangul）、PDF 或 EPUB 书稿，一次生成印刷用正文 PDF、封面 PDF 和 EPUB 电子书。",
+      },
+      features: {
+        ko: ["판형·여백·쪽번호·차례·각주까지 조판한 인쇄용 PDF", "쪽수에 맞춘 책등과 ISBN 바코드가 들어간 표지", "서점에 올릴 수 있는 EPUB 전자책, 베타 기간 무료"],
+        en: ["Print PDF typeset with trim size, margins, page numbers, contents and footnotes", "Cover with a spine sized to your page count and an ISBN barcode", "EPUB e-books ready for online bookstores; free during beta"],
+        ja: ["判型・余白・ページ番号・目次・脚注まで組版した印刷用PDF", "ページ数に合わせた背幅とISBNバーコード入りの表紙", "書店に登録できるEPUB電子書籍、ベータ期間は無料"],
+        zh: ["排好开本、页边距、页码、目录和脚注的印刷 PDF", "按页数计算书脊并带 ISBN 条码的封面", "可上架书店的 EPUB 电子书，测试期间免费"],
+      },
+    },
   },
   {
     slug: "ylia-studio", name: same("YLIA Studio"), group: "tools", status: "soon",
